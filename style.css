@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url("foto.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 20px;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    max-width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    border-collapse: collapse;
+    color: white;
+    margin: 20px auto;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    text-align: left;
+    font-size: 16px;
+}
+
+table th {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+table tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+table tr:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+.tombol {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.tombol:hover {
+    background: #218838;
+}
+
+form {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    margin: auto;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+a.edit {
+    color: #1abc9c;     
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.edit:hover {
+    color: #16a085;
+}
+
+a.hapus {
+    color: #e74c3c;     
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.hapus:hover {
+    color: #c0392b;
+}

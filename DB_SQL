@@ -1,8 +1,6 @@
--- Membuat database
 CREATE DATABASE IF NOT EXISTS DB_Alumni_Stella;
 USE DB_Alumni_Stella;
 
--- Membuat tabel alumni sesuai instruksi
 CREATE TABLE alumni (
     Id_Alumni INT(11) AUTO_INCREMENT PRIMARY KEY,
     Nama_Lengkap VARCHAR(100) NOT NULL,
